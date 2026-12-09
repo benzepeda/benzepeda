@@ -15,6 +15,7 @@ Software architect and founder. I build HR, payroll and attendance platforms use
 | --- | --- |
 | [**blind-cv**](https://github.com/benzepeda/blind-cv) · [try it](https://benzepeda.github.io/blind-cv/) | Anonymize CVs for blind hiring: names, photos, ages, contact data and national IDs from 20+ countries. |
 | [**signup-shield**](https://github.com/benzepeda/signup-shield) · [try it](https://benzepeda.github.io/signup-shield/) | Risk score for fake and bot signups, with the signals that explain it. TypeScript, zero dependencies. |
+| [**latam-ids**](https://github.com/benzepeda/latam-ids) · [try it](https://benzepeda.github.io/latam-ids/) | Validate, format and detect ID and tax numbers from Latin American countries. TypeScript, zero dependencies. |
 
 ### Tech I use
 
