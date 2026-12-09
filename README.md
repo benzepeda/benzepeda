@@ -14,7 +14,7 @@ Software architect and founder. I build HR, payroll and attendance platforms use
 | Project | What it does |
 | --- | --- |
 | [**blind-cv**](https://github.com/benzepeda/blind-cv) · [demo](https://benzepeda.github.io/blind-cv/) | Anonymize CVs for blind hiring: names, photos, ages, contact data and national IDs from 20+ countries. |
-| **signup-shield** · *coming soon* | Risk score for fake and bot signups, with the signals that explain it. |
+| [**signup-shield**](https://github.com/benzepeda/signup-shield) · [demo](https://benzepeda.github.io/signup-shield/) | Risk score for fake and bot signups, with the signals that explain it. TypeScript, zero dependencies. |
 
 ### Tech I use
 
